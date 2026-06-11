@@ -21,7 +21,7 @@
             "name": "Juan Jesús Rodríguez Escobar",
             "url": "https://jjrodrigueze02-crypto.github.io/",
             "jobTitle": "Desarrollador Web y Técnico en Sistemas",
-            "gdescription": "Proramador de aplicaciones web, especialista en sistemas, montaje y mantenimiento de equipos informáticos.",
+            "description": "Programador de aplicaciones web, especialista en sistemas, montaje y mantenimiento de equipos informáticos.",
             "sameAs": [
                 "https://github.com/jjrodrigueze02-crypto"
             ],
@@ -74,28 +74,100 @@
 <body>
     <!--aquí va las redes sociales tuyas, es dificil de entender, el rel="noopener noreferrer" es para mejorar el rendimiento y
     que la pagina cargue más rápido-->
-    <aside class="top-contact-bar" aria-label="Redes sociales">
-        <a href="https://github.com/jjrodrigueze02-crypto" rel="noopener noreferrer" aria-label="Cuenta de GitHub" class="top-link">GitHub</a>
-        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Cuenta de instragram de Juan Jesús" class="top-link">Instagram</a>
+    <aside class="social-media-bar" aria-label="Redes sociales">
+        <a href="https://github.com/jjrodrigueze02-crypto" target="_blank" rel="noopener noreferrer" aria-label="Cuenta de GitHub" class="social-media-text">GitHub</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Cuenta de Instagram de Juan Jesús" class="social-media-text">Instagram</a>
     </aside>
 
     <header>
-        <h1 class="visually-hidden">Juan Jesús Rodríguez Escobar — Desarrollador de apliaciones y Técnico en Sistemas</h1>
-        <img class="ink-stain-left" src="src/decoration/ink-left.png">
-        <img class="ink-stain-rigth" src="src/decoration/ink-rigth.png">
+        <h1 class="visually-hidden">Juan Jesús Rodríguez Escobar — Desarrollador de aplicaciones y Técnico en Sistemas</h1>
+        <img class="ink-stain-left" src="src/decoration/ink-left.png" alt="" aria-hidden="true">
+        <img class="ink-stain-rigth" src="src/decoration/ink-rigth.png" alt="" aria-hidden="true">
         <div class="start-tittle">
-            <img class="tittle" src="src/icon/tittle.png">
+            <img class="tittle" src="src/icon/tittle.png" alt="Juan Jesús Rodríguez Escobar — Desarrollo Web y Sistemas">
         </div>
     </header>
 
 
     <nav aria-label="Navegación principal">
-        <button class="button-nav" type="button" aria-label="Experiencia">Experiencia</button>
-        <button class="button-nav" type="button" aria-label="Sistemas">Sistemas</button>
-        <button class="button-nav" type="button">Skills</button>
+        <button class="button-nav" type="button" aria-label="Proyectos">Proyectos</button>
+        <button class="button-nav" type="button" aria-label="Contratación">Contratación</button>
     </nav>
 
     <main>
-        <!--aquí va el main, importante hacerlo prro-->
+        
     </main>
+
+    <!-- #region agent log -->
+    <script>
+    (function () {
+        function send(hypothesisId, message, data) {
+            fetch('http://127.0.0.1:7919/ingest/9b56b2c0-31f6-4376-a8d1-3ddfba76d8f5', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'X-Debug-Session-Id': '565432' },
+                body: JSON.stringify({
+                    sessionId: '565432',
+                    runId: 'post-fix',
+                    hypothesisId: hypothesisId,
+                    location: 'index.html:debug',
+                    message: message,
+                    data: data,
+                    timestamp: Date.now()
+                })
+            }).catch(function () {});
+        }
+
+        window.addEventListener('load', function () {
+            var protocol = location.protocol;
+            var sheets = Array.prototype.slice.call(document.styleSheets);
+            var localSheet = sheets.find(function (s) {
+                return s.href && s.href.indexOf('style.css') !== -1;
+            });
+
+            send('A', 'stylesheet load status', {
+                protocol: protocol,
+                styleSheetCount: sheets.length,
+                localCssHref: localSheet ? localSheet.href : null,
+                localCssRules: localSheet ? (function () {
+                    try { return localSheet.cssRules ? localSheet.cssRules.length : 'blocked'; }
+                    catch (e) { return 'blocked:' + e.name; }
+                })() : null
+            });
+
+            var aside = document.querySelector('aside');
+            var asideClass = aside ? aside.className : null;
+            var asideBg = aside ? getComputedStyle(aside).backgroundColor : null;
+            var asideDisplay = aside ? getComputedStyle(aside).display : null;
+
+            send('B', 'aside class vs css selectors', {
+                asideClass: asideClass,
+                matchesSocialMediaBar: asideClass === 'social-media-bar',
+                matchesTopContactBar: asideClass === 'top-contact-bar',
+                computedBackground: asideBg,
+                computedDisplay: asideDisplay,
+                expectedSocialBarBg: 'rgb(0, 0, 0)'
+            });
+
+            var bodyFont = getComputedStyle(document.body).fontFamily;
+            var bodyBg = getComputedStyle(document.body).backgroundColor;
+
+            send('C', 'body computed styles', {
+                fontFamily: bodyFont,
+                backgroundColor: bodyBg,
+                poppinsLoaded: bodyFont.toLowerCase().indexOf('poppins') !== -1,
+                expectedBodyBg: 'rgb(255, 255, 235)'
+            });
+
+            var btn = document.querySelector('.button-nav');
+            send('D', 'button-nav computed styles', {
+                found: !!btn,
+                borderColor: btn ? getComputedStyle(btn).borderColor : null,
+                color: btn ? getComputedStyle(btn).color : null,
+                expectedBorder: 'rgb(240, 0, 101)'
+            });
+        });
+    })();
+    </script>
+    <!-- #endregion -->
+</body>
 </html>
