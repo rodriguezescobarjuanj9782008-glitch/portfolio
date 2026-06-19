@@ -4,7 +4,7 @@
 
 .grid {
   display: grid;
-  gap: var(--space-xl);
+  gap: var(--spacing-xl);
 }
 
 .grid--2 {
