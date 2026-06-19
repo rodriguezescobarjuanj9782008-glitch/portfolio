@@ -1,0 +1,120 @@
+/* ═══════════════════════════════════════════
+   Layout: Hero
+   ═══════════════════════════════════════════ */
+
+.hero {
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4xl) var(--space-lg);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero__inner {
+  max-width: var(--narrow-width);
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-lg);
+  padding: var(--space-2xs) var(--space-md);
+  background-color: rgba(109, 155, 118, 0.15);
+  border-radius: var(--radius-full);
+}
+
+.hero__eyebrow-dot {
+  width: 6px;
+  height: 6px;
+  background-color: var(--color-accent);
+  border-radius: var(--radius-full);
+  animation: pulse 2s var(--ease-out) infinite;
+}
+
+.hero__title {
+  margin-bottom: var(--space-lg);
+}
+
+.hero__title-accent {
+  color: var(--color-accent);
+}
+
+.hero__subtitle {
+  font-size: var(--fs-lg);
+  color: var(--color-text-muted);
+  line-height: var(--leading-loose);
+  max-width: 36rem;
+  margin: 0 auto var(--space-2xl);
+}
+
+.hero__actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+/* ── Orbe decorativo del hero ────────────── */
+
+.hero__orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+.hero__orb--1 {
+  width: 500px;
+  height: 500px;
+  background: var(--color-sage);
+  top: -15%;
+  right: -10%;
+}
+
+.hero__orb--2 {
+  width: 400px;
+  height: 400px;
+  background: var(--color-teal);
+  bottom: -10%;
+  left: -10%;
+}
+
+/* ── Animación del punto ─────────────────── */
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%      { opacity: 0.4; transform: scale(1.5); }
+}
+
+/* ── Animación de entrada ────────────────── */
+
+.hero__inner > * {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.8s var(--ease-out) forwards;
+}
+
+.hero__inner > *:nth-child(1) { animation-delay: 0.1s; }
+.hero__inner > *:nth-child(2) { animation-delay: 0.25s; }
+.hero__inner > *:nth-child(3) { animation-delay: 0.4s; }
+.hero__inner > *:nth-child(4) { animation-delay: 0.55s; }
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

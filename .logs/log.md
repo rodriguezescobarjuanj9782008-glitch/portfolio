@@ -4,11 +4,23 @@
 
 ---
 
-## [2026-06-11 15:06] — Cambio de código
+## [2026-06-19 14:09] — Cambio de código
 
 **Archivo:** `index.html`
-**Tipo:** Bugfix
+**Tipo:** Feature
 **Autor:** Claude
 
 **Qué cambió:**
-Confirmado desajuste de clases HTML/CSS como causa raíz. HTML en git HEAD usaba `top-contact-bar`/`top-link` pero CSS solo define `.social-media-bar`/`.social-media-text`. Working tree alineado con `social-media-bar`/`social-media-text`. Instrumentación debug en `runId: post-fix`.
+HTML reescrito completamente. Antes: esqueleto vacío (solo DOCTYPE + head + body vacío). Ahora: landing page completa con nav fija, hero fullscreen, secciones sobre-mí/proyectos/habilidades/contacto, y footer. Incluye Google Fonts (Inter + Outfit), meta description para SEO, y atributos data-reveal para scroll animations.
+
+---
+
+## [2026-06-19 14:09] — Cambio de código
+
+**Archivo:** `src/css/main.css`
+**Tipo:** Config
+**Autor:** Claude
+
+**Qué cambió:**
+Antes: archivo vacío. Ahora: punto de entrada CSS con @import de todos los módulos en orden de dependencia (base → layouts → components).
+
