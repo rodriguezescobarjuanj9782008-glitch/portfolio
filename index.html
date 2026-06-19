@@ -6,13 +6,9 @@
     <title>Portfolio — Juan Jesús Rodríguez Escobar</title>
     <meta name="description" content="Portfolio de Juan Jesús Rodríguez Escobar. Desarrollo web, diseño y proyectos creativos.">
 
-    <!-- Fuentes -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700&display=swap" rel="stylesheet">
-
     <!-- Estilos -->
     <link rel="stylesheet" href="src/css/main.css">
+
 </head>
 <body>
 
@@ -28,9 +24,9 @@
             </button>
 
             <div class="nav__links" id="nav-links">
-                <a href="#sobre-mi" class="nav__link">Sobre mí</a>
                 <a href="#proyectos" class="nav__link">Proyectos</a>
-                <a href="#habilidades" class="nav__link">Habilidades</a>
+                <a href="#experiencia" class="nav__link">Experiencia</a>
+                <a href="#skills" class="nav__link">Skills</a>
                 <a href="#contacto" class="nav__link">Contacto</a>
             </div>
         </div>
@@ -38,9 +34,6 @@
 
     <!-- Hero -->
     <section class="hero" id="hero">
-        <div class="hero__orb hero__orb--1"></div>
-        <div class="hero__orb hero__orb--2"></div>
-
         <div class="hero__inner">
             <span class="hero__eyebrow">
                 <span class="hero__typing">Bienvenido!👋</span>
@@ -49,56 +42,11 @@
                 Desarrollador Full Stack<br><span class="hero__title-accent">Juan Jesús Rodriguez Escobar</span>
             </h1>
 
-            <p class="hero__subtitle">
-                Estudiante de 
-            </p>
+            <p class="hero__subtitle">Aspirante a Tecnico en Desarrollo de Aplicaciones WEB y Software en desarrollo y crecimiento. Muy sociable y con una <br>actitud positiva. Gran capacidad para trabajar en equipo y abierto a mejorar. ✪</p>
 
             <div class="hero__actions">
                 <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
                 <a href="#contacto" class="btn btn--outline">Hablemos</a>
-            </div>
-        </div>
-    </section>
-
-    <!--about me-->
-
-    <section class="section section--alt" id="sobre-mi">
-        <div class="section__inner">
-            <div class="section__header" data-reveal>
-                <span class="section__eyebrow">Sobre mí</span>
-                <h2 class="section__title">Un poco de contexto</h2>
-                <p class="section__subtitle">
-                    Me apasiona construir cosas para la web. Disfruto 
-                    el proceso completo: desde la idea inicial hasta el 
-                    detalle en la interfaz.
-                </p>
-            </div>
-
-            <div class="grid grid--3">
-                <div class="card" data-reveal data-reveal-delay="0">
-                    <span class="card__tag">Enfoque</span>
-                    <h3 class="card__title">Frontend</h3>
-                    <p class="card__text">
-                        Interfaces responsivas, accesibles y con 
-                        atención al detalle visual.
-                    </p>
-                </div>
-                <div class="card" data-reveal data-reveal-delay="1">
-                    <span class="card__tag">Interés</span>
-                    <h3 class="card__title">Diseño</h3>
-                    <p class="card__text">
-                        Tipografía, color y composición como 
-                        herramientas para comunicar mejor.
-                    </p>
-                </div>
-                <div class="card" data-reveal data-reveal-delay="2">
-                    <span class="card__tag">Mentalidad</span>
-                    <h3 class="card__title">Aprendizaje</h3>
-                    <p class="card__text">
-                        Siempre explorando nuevas tecnologías y 
-                        formas de resolver problemas.
-                    </p>
-                </div>
             </div>
         </div>
     </section>
@@ -141,12 +89,53 @@
         </div>
     </section>
 
-    <!--Habilidades-->
+    <!-- Experiencia -->
 
-    <section class="section section--alt" id="habilidades">
+    <section class="section section--alt" id="experiencia">
+        <div class="section__inner">
+            <div class="section__header" data-reveal>
+                <span class="section__eyebrow">Experiencia</span>
+                <h2 class="section__title">Trayectoria Profesional</h2>
+                <p class="section__subtitle">
+                    Mi recorrido y roles desempeñados en el desarrollo de software y tecnología.
+                </p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline__item" data-reveal data-reveal-delay="0">
+                    <div class="timeline__meta">
+                        <span class="timeline__date">2025 — Presente</span>
+                        <span class="timeline__company">Empresa de Software</span>
+                    </div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__role">Desarrollador Full Stack Junior</h3>
+                        <p class="timeline__text">
+                            Desarrollo de nuevas funcionalidades utilizando React, Node.js y PostgreSQL. Colaboración en el ciclo de vida completo de aplicaciones e integración de APIs externas.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline__item" data-reveal data-reveal-delay="1">
+                    <div class="timeline__meta">
+                        <span class="timeline__date">2024 — 2025</span>
+                        <span class="timeline__company">Startup Tecnológica</span>
+                    </div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__role">Desarrollador Frontend (Prácticas)</h3>
+                        <p class="timeline__text">
+                            Implementación y optimización de interfaces de usuario responsivas. Maquetación con HTML5, CSS semántico y JavaScript interactivo siguiendo principios de diseño UI/UX.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Skills-->
+
+    <section class="section section--alt" id="skills">
         <div class="section__inner">
             <div class="section__header section__header--center" data-reveal>
-                <span class="section__eyebrow">Habilidades</span>
+                <span class="section__eyebrow">Skills</span>
                 <h2 class="section__title">Herramientas que uso</h2>
             </div>
 
@@ -200,9 +189,9 @@
             <nav class="footer__nav" aria-label="Enlaces del footer">
                 <div>
                     <h4 class="footer__heading">Navegación</h4>
-                    <a href="#sobre-mi" class="footer__link">Sobre mí</a>
                     <a href="#proyectos" class="footer__link">Proyectos</a>
-                    <a href="#habilidades" class="footer__link">Habilidades</a>
+                    <a href="#experiencia" class="footer__link">Experiencia</a>
+                    <a href="#skills" class="footer__link">Skills</a>
                     <a href="#contacto" class="footer__link">Contacto</a>
                 </div>
                 <div>

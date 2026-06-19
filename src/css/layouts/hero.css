@@ -38,11 +38,12 @@
 }
 
 .hero__subtitle {
-  font-size: var(--font-size-lg);
+  font-size: var(--font-size-sm);
   color: var(--color-text-muted);
   line-height: var(--line-height-loose);
   max-width: 36rem;
-  margin: 0 auto var(--spacing-2xl);
+  margin-bottom: var(--spacing-lg);
+  margin-top: var(--spacing-md);
 }
 
 .hero__actions {
@@ -87,7 +88,7 @@
   }
   45%, /*Esto de aqui es lo que tarda en escribir*/
   70% {
-    width: 7.2em; /*Esto de aquí ajusta la distancia que recorre el cursor*/
+    width: 8rem; /*Esto de aquí ajusta la distancia que recorre el cursor*/
   }
   90%,
   100% {

@@ -1,5 +1,5 @@
 :root {
-  /* ── Paleta principal ──────────────────── */
+  /* Paleta principal */
   --color-sage:        #C1D0BE;
   --color-leaf:        #6D9B76;
   --color-teal:        #5D8A83;
@@ -7,14 +7,14 @@
   --color-forest:      #3E5C5B;
   --color-slate:       #2B3E50;
 
-  /* ── Neutros ───────────────────────────── */
+  /* Neutros */
   --color-white:       #F7F9F7;
   --color-off-white:   #EEF2ED;
   --color-gray-100:    #D8DED6;
   --color-gray-600:    #6B756A;
   --color-gray-900:    #1A2420;
 
-  /* ── Semánticos (dark mode) ────────────── */
+  /* Semánticos  */
   --color-bg:          var(--color-gray-900);
   --color-bg-alt:      #1F2D28;
   --color-text:        var(--color-off-white);
@@ -23,9 +23,9 @@
   --color-accent-dark: var(--color-forest);
   --color-surface:     var(--color-slate);
 
-  /* ── Tipografía ────────────────────────── */
-  --font-display:  'Outfit', system-ui, sans-serif;
-  --font-body:     'Inter', system-ui, sans-serif;
+  /* Tipografía */
+  --font-display:  'Archivo', system-ui, sans-serif;
+  --font-mono:     'IBM Plex Mono', monospace;
 
   --font-size-xs:    clamp(0.75rem,  0.7rem  + 0.25vw, 0.875rem);
   --font-size-sm:    clamp(0.875rem, 0.8rem  + 0.35vw, 1rem);
@@ -48,7 +48,7 @@
   --letter-spacing-normal: 0;
   --letter-spacing-wide:   0.04em;
 
-  /* ── Espaciado ─────────────────────────── */
+  /* Espaciado  */
   --spacing-2xs:  0.25rem;   /*  4px */
   --spacing-xs:   0.5rem;    /*  8px */
   --spacing-sm:   0.75rem;   /* 12px */
@@ -59,22 +59,22 @@
   --spacing-3xl:  4rem;      /* 64px */
   --spacing-4xl:  6rem;      /* 96px */
 
-  /* ── Bordes y radios ───────────────────── */
+  /* Bordes y radios */
   --border-radius-sm:  0.375rem;
   --border-radius-md:  0.625rem;
   --border-radius-lg:  1rem;
   --border-radius-full: 9999px;
 
-  /* ── Sombras ───────────────────────────── */
+  /* Sombras */
   --shadow-sm:  0 1px 3px  rgba(0, 0, 0, 0.2);
   --shadow-md:  0 4px 12px rgba(0, 0, 0, 0.3);
   --shadow-lg:  0 8px 30px rgba(0, 0, 0, 0.4);
 
-  /* ── Transiciones ──────────────────────── */
+  /* Transiciones */
   --transition-ease:   cubic-bezier(0.22, 1, 0.36, 1);
   --transition-duration:   0.3s;
 
-  /* ── Layout ────────────────────────────── */
+  /*  Layout */
   --content-width: 72rem;    /* 1152px */
   --narrow-width:  48rem;    /*  768px */
 }
