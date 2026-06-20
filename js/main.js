@@ -1,6 +1,4 @@
-/* ═══════════════════════════════════════════
-   main.js — interactividad base
-   ═══════════════════════════════════════════ */
+
 
 document.addEventListener('DOMContentLoaded', () => {
   initNav();
@@ -23,24 +21,6 @@ function initNav() {
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  // Hamburger toggle
-  if (toggle && links) {
-    toggle.addEventListener('click', () => {
-      const isOpen = toggle.classList.toggle('nav__toggle--open');
-      links.classList.toggle('nav__links--open', isOpen);
-      toggle.setAttribute('aria-expanded', isOpen);
-    });
-
-    // Cerrar al hacer click en un link
-    links.querySelectorAll('.nav__link').forEach(link => {
-      link.addEventListener('click', () => {
-        toggle.classList.remove('nav__toggle--open');
-        links.classList.remove('nav__links--open');
-        toggle.setAttribute('aria-expanded', 'false');
-      });
-    });
-  }
-}
 
 /* ── Scroll Reveal ───────────────────────── */
 

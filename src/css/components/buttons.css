@@ -38,14 +38,16 @@
   outline-offset: 3px;
 }
 
-/* ── Variantes ───────────────────────────── */
+/*  Variantes  */
 
-.btn--primary {
+/*  Permite crear un boton con un interior  */
+
+.btn--relleno {
   background-color: var(--color-accent);
   color: var(--color-white);
 }
 
-.btn--primary:hover {
+.btn--relleno:hover {
   background-color: var(--color-forest);
 }
 

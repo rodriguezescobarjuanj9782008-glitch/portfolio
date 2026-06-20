@@ -5,7 +5,7 @@
   justify-content: left;
   padding: var(--spacing-4xl) var(--spacing-lg);
   padding-top: 25vh;
-  padding-left: 15vw;
+  padding-left: 20vw;
   position: relative;
   overflow: hidden;
 }
@@ -16,6 +16,21 @@
   position: relative;
   z-index: 1;
 }
+
+.hero__socialmedia {
+  width: 3rem;
+  height: 3rem;
+  margin-right: var(--spacing-md);
+  display:inline-block;
+  transition: transform 0.25s ease, color 0.25s ease, opacity 0.25s ease;
+}
+
+.hero__socialmedia:hover {
+  color: var(--color-primary, #6c63ff);
+  transform: scale(1.15);
+  opacity: 0.9;
+}
+
 
 .hero__typing {
   display: inline-block;
@@ -53,7 +68,7 @@
   gap: var(--spacing-md);
   flex-wrap: wrap;
 }
-/* ── Animación de entrada ────────────────── */
+/* Animación de entrada */
 
 .hero__inner > * {
   opacity: 0;
@@ -88,7 +103,7 @@
   }
   45%, /*Esto de aqui es lo que tarda en escribir*/
   70% {
-    width: 8rem; /*Esto de aquí ajusta la distancia que recorre el cursor*/
+    width: 9rem; /*Esto de aquí ajusta la distancia que recorre el cursor*/
   }
   90%,
   100% {
