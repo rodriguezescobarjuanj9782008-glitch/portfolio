@@ -3,99 +3,207 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Juan Jesús Rodríguez Escobar · Portfolio de Desarrollo Web y Sistemas</title>
-    <meta name="description" content="Portfolio de Juan Jesús Rodríguez Escobar. Programador de aplicaciones web, especialista en sistemas, montaje y mantenimiento de equipos informáticos.">
-    <meta name="keywords" content="Juan Jesús Rodríguez Escobar, portfolio, desarrollador web, programador, sistemas informáticos, montaje de equipos, mantenimiento informático, reparación, redes, seguridad informática, electrónica">
-    <meta name="author" content="Juan Jesús Rodríguez Escobar">
-    <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#ffffeb">
-    <link rel="canonical" href="https://jjrodrigueze02-crypto.github.io/">
+    <title>Portfolio — Juan Jesús Rodríguez Escobar</title>
+    <meta name="description" content="Portfolio de Juan Jesús Rodríguez Escobar. Desarrollo web, diseño y proyectos creativos.">
 
-    <!--con este script puedo mejorar el seo de mi pagina web, es bastante practico una vez entiendes que hace-->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "ProfilePage",
-        "mainEntity": {
-            "@type": "Person",
-            "name": "Juan Jesús Rodríguez Escobar",
-            "url": "https://jjrodrigueze02-crypto.github.io/",
-            "jobTitle": "Desarrollador Web y Técnico en Sistemas",
-            "gdescription": "Proramador de aplicaciones web, especialista en sistemas, montaje y mantenimiento de equipos informáticos.",
-            "sameAs": [
-                "https://github.com/jjrodrigueze02-crypto"
-            ],
-            "knowsAbout": [
-                "Desarrollo Web",
-                "Programación",
-                "Sistemas Informáticos",
-                "Montaje de Equipos",
-                "Redes",
-                "Seguridad Informática"
-            ]
-        }
-    }
-    </script>
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="public/favicon.png">
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Estilos -->
+    <link rel="stylesheet" href="src/css/main.css">
 
-    <!-- Open Graph (WhatsApp, Instagram, Facebook) -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://jjrodrigueze02-crypto.github.io/">
-    <meta property="og:title" content="Juan Jesús Rodríguez Escobar · Portfolio">
-    <meta property="og:description" content="Programador de aplicaciones web, especialista en sistemas, montaje y mantenimiento de equipos informáticos.">
-    <meta property="og:image" content="https://jjrodrigueze02-crypto.github.io/src/wall/opengraph.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Portfolio de Juan Jesús Rodríguez Escobar — Desarrollo Web y Sistemas">
-    <meta property="og:locale" content="es_ES">
-    <meta property="og:site_name" content="Juan Jesús Rodríguez Escobar">
-
-    <!-- Twitter Cards -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@jotajota">
-    <meta name="twitter:title" content="Juan Jesús Rodríguez Escobar · Portfolio">
-    <meta name="twitter:description" content="Programador de aplicaciones web, especialista en sistemas, montaje y mantenimiento de equipos informáticos.">
-    <meta name="twitter:image" content="https://jjrodrigueze02-crypto.github.io/src/wall/opengraph.png">
-    <meta name="twitter:image:alt" content="Portfolio de Juan Jesús Rodríguez Escobar — Desarrollo Web y Sistemas">
-
-    <!-- Favicons -->
-    <link rel="icon" type="image/png" sizes="16x16" href="src/icon/favicon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="src/icon/favicon.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="src/icon/favicon.png">
-
-    <!--esto linkea tanto el css como el javascript-->
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
 </head>
 <body>
-    <!--aquí va las redes sociales tuyas, es dificil de entender, el rel="noopener noreferrer" es para mejorar el rendimiento y
-    que la pagina cargue más rápido-->
-    <aside class="top-contact-bar" aria-label="Redes sociales">
-        <a href="https://github.com/jjrodrigueze02-crypto" rel="noopener noreferrer" aria-label="Cuenta de GitHub" class="top-link">GitHub</a>
-        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Cuenta de instragram de Juan Jesús" class="top-link">Instagram</a>
-    </aside>
 
-    <header>
-        <h1 class="visually-hidden">Juan Jesús Rodríguez Escobar — Desarrollador de apliaciones y Técnico en Sistemas</h1>
-        <img class="ink-stain-left" src="src/decoration/ink-left.png">
-        <img class="ink-stain-rigth" src="src/decoration/ink-rigth.png">
-        <div class="start-tittle">
-            <img class="tittle" src="src/icon/tittle.png">
+    <!--Navegación-->
+    <nav class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="#" class="nav__logo">JJ<span>.</span></a>
+
+            <div class="nav__links" id="nav-links">
+                <a href="#proyectos" class="nav__link">Proyectos</a>
+                <a href="#experiencia" class="nav__link">Experiencia</a>
+                <a href="#skills" class="nav__link">Skills</a>
+                <a href="#contacto" class="nav__link">Contacto</a>
+            </div>
         </div>
-    </header>
-
-
-    <nav aria-label="Navegación principal">
-        <button class="button-nav" type="button" aria-label="Experiencia">Experiencia</button>
-        <button class="button-nav" type="button" aria-label="Sistemas">Sistemas</button>
-        <button class="button-nav" type="button">Skills</button>
     </nav>
 
-    <main>
-        <!--aquí va el main, importante hacerlo prro-->
-    </main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero__inner">
+            <span class="hero__eyebrow">
+                <span class="hero__typing">Bienvenido!👋</span>
+            </span>
+            <h1 class="hero__title">
+                Desarrollador Full Stack<br><span class="hero__title-accent">Juan Jesús Rodriguez Escobar</span>
+            </h1>
+
+            <p class="hero__subtitle">Aspirante a Tecnico en Desarrollo de Aplicaciones WEB y Software en desarrollo y crecimiento. Muy sociable y con una <br>actitud positiva. Gran capacidad para trabajar en equipo y abierto a mejorar. ✪</p>
+
+            <div class="hero__actions">
+                <a href="https://github.com/juanjesusrodriguez-08" class="hero__socialmedia"><image src="public/assets/images/github.png"></image></a>
+                <a href="#proyectos" class="hero__socialmedia"><image src="public/assets/images/linkedin.png"></image></a>
+                
+            </div>
+        </div>
+    </section>
+
+    <!--Proyectos-->
+
+    <section class="section" id="proyectos">
+        <div class="section__inner">
+            <div class="section__header section__header--center" data-reveal>
+                <span class="section__eyebrow">Proyectos</span>
+                <h2 class="section__title">Trabajo seleccionado</h2>
+                <p class="section__subtitle">Una muestra de proyectos en los que he trabajado recientemente.</p>
+            </div>
+
+            <div class="grid grid--2">
+                <div class="card" data-reveal data-reveal-delay="0">
+                    <span class="card__tag">Web App</span>
+                    <h3 class="card__title">Proyecto Uno</h3>
+                    <p class="card__text">
+                        Descripción breve del proyecto. Sustituye este 
+                        texto con los detalles reales.
+                    </p>
+                    <div class="card__footer">
+                        <a href="#" class="btn btn--ghost">Ver más →</a>
+                    </div>
+                </div>
+                <div class="card" data-reveal data-reveal-delay="1">
+                    <span class="card__tag">Diseño</span>
+                    <h3 class="card__title">Proyecto Dos</h3>
+                    <p class="card__text">Descripción breve del proyecto. Sustituye este 
+                        texto con los detalles reales.</p>
+                    <div class="card__footer">
+                        <a href="#" class="btn btn--ghost">Ver más →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiencia -->
+
+    <section class="section section--alt" id="experiencia">
+        <div class="section__inner">
+            <div class="section__header" data-reveal>
+                <span class="section__eyebrow">Experiencia</span>
+                <h2 class="section__title">Trayectoria Profesional</h2>
+                <p class="section__subtitle">
+                    Mi recorrido y roles desempeñados en el desarrollo de software y tecnología.
+                </p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline__item" data-reveal data-reveal-delay="0">
+                    <div class="timeline__meta">
+                        <span class="timeline__date">2025 — Presente</span>
+                        <span class="timeline__company">Empresa de Software</span>
+                    </div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__role">Desarrollador Full Stack Junior</h3>
+                        <p class="timeline__text">
+                            Desarrollo de nuevas funcionalidades utilizando React, Node.js y PostgreSQL. Colaboración en el ciclo de vida completo de aplicaciones e integración de APIs externas.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline__item" data-reveal data-reveal-delay="1">
+                    <div class="timeline__meta">
+                        <span class="timeline__date">2024 — 2025</span>
+                        <span class="timeline__company">Startup Tecnológica</span>
+                    </div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__role">Desarrollador Frontend (Prácticas)</h3>
+                        <p class="timeline__text">
+                            Implementación y optimización de interfaces de usuario responsivas. Maquetación con HTML5, CSS semántico y JavaScript interactivo siguiendo principios de diseño UI/UX.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Skills-->
+
+    <section class="section section--alt" id="skills">
+        <div class="section__inner">
+            <div class="section__header section__header--center" data-reveal>
+                <span class="section__eyebrow">Skills</span>
+                <h2 class="section__title">Herramientas que uso</h2>
+            </div>
+
+            <div class="grid grid--4">
+                <div class="card" data-reveal data-reveal-delay="0">
+                    <h4 class="card__title">HTML & CSS</h4>
+                    <p class="card__text">Semántica, accesibilidad, diseño responsivo.</p>
+                </div>
+                <div class="card" data-reveal data-reveal-delay="1">
+                    <h4 class="card__title">JavaScript</h4>
+                    <p class="card__text">ES6+, DOM, APIs, patrones modernos.</p>
+                </div>
+                <div class="card" data-reveal data-reveal-delay="2">
+                    <h4 class="card__title">Git</h4>
+                    <p class="card__text">Control de versiones, ramas, colaboración.</p>
+                </div>
+                <div class="card" data-reveal data-reveal-delay="3">
+                    <h4 class="card__title">Diseño UI</h4>
+                    <p class="card__text">Figma, sistemas de diseño, prototipado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section" id="contacto">
+        <div class="section__inner">
+            <div class="section__header section__header--center" data-reveal>
+                <span class="section__eyebrow">Contacto</span>
+                <h2 class="section__title">¿Trabajamos juntos?</h2>
+                <p class="section__subtitle">
+                    Si tienes un proyecto en mente o simplemente quieres 
+                    charlar, estaré encantado de escucharte.
+                </p>
+            </div>
+
+            <div style="text-align: center;" data-reveal data-reveal-delay="1">
+                <a href="mailto:tu@email.com" class="btn btn--relleno">Enviar email</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <div class="footer__logo">JJ<span>.</span></div>
+                <p class="footer__tagline">Construyendo experiencias digitales con propósito.</p>
+            </div>
+
+            <nav class="footer__nav" aria-label="Enlaces del footer">
+                <div>
+                    <h4 class="footer__heading">Navegación</h4>
+                    <a href="#proyectos" class="footer__link">Proyectos</a>
+                    <a href="#experiencia" class="footer__link">Experiencia</a>
+                    <a href="#skills" class="footer__link">Skills</a>
+                    <a href="#contacto" class="footer__link">Contacto</a>
+                </div>
+                <div>d
+                    <h4 class="footer__heading">Social</h4>
+                    <a href="#" class="footer__link" target="_blank" rel="noopener">GitHub</a>
+                    <a href="#" class="footer__link" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+            </nav>
+        </div>
+
+        <div class="footer__bottom">
+            <span>&copy; 2026 Juan Jesús Rodríguez Escobar</span>
+            <span>Hecho con cuidado</span>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
 </html>
