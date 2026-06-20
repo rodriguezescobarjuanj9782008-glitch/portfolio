@@ -1,80 +1,81 @@
 :root {
   /* Paleta principal */
-  --color-sage:        #C1D0BE;
-  --color-leaf:        #6D9B76;
-  --color-teal:        #5D8A83;
-  --color-moss:        #5B7B7A;
-  --color-forest:      #3E5C5B;
-  --color-slate:       #2B3E50;
+  --color-verde-claro:        #C1D0BE;
+  --color-verde:              #6D9B76;
+  --color-verde-azulado:      #5D8A83;
+  --color-verde-oscuro:       #5B7B7A;
+  --color-verde-muy-oscuro:   #3E5C5B;
+  --color-azul-grisaceo:      #2B3E50;
 
   /* Neutros */
-  --color-white:       #F7F9F7;
-  --color-off-white:   #EEF2ED;
-  --color-gray-100:    #D8DED6;
-  --color-gray-600:    #6B756A;
-  --color-gray-900:    #1A2420;
+  --color-blanco:        #F7F9F7;
+  --color-casi-blanco:   #EEF2ED;
+  --color-gris-claro:    #D8DED6;
+  --color-gris:          #6B756A;
+  --color-gris-oscuro:   #1A2420;
 
   /* Semánticos  */
-  --color-bg:          var(--color-gray-900);
-  --color-bg-alt:      #1F2D28;
-  --color-text:        var(--color-off-white);
-  --color-text-muted:  var(--color-gray-100);
-  --color-accent:      var(--color-leaf);
-  --color-accent-dark: var(--color-forest);
-  --color-surface:     var(--color-slate);
+  --color-fondo:          var(--color-gris-oscuro);
+  --color-fondo-alterno:  #1F2D28;
+  --color-texto:          var(--color-casi-blanco);
+  --color-texto-suave:    var(--color-gris-claro);
+  --color-acento:         var(--color-verde);
+  --color-acento-oscuro:  var(--color-verde-muy-oscuro);
+  --color-acento-secundario: #6c63ff;
+  --color-superficie:     var(--color-azul-grisaceo);
 
   /* Tipografía */
-  --font-display:  'Archivo', system-ui, sans-serif;
-  --font-mono:     'IBM Plex Mono', monospace;
+  --fuente-titulos:  'Archivo', system-ui, sans-serif;
+  --fuente-mono:     'IBM Plex Mono', monospace;
 
-  --font-size-xs:    clamp(0.75rem,  0.7rem  + 0.25vw, 0.875rem);
-  --font-size-sm:    clamp(0.875rem, 0.8rem  + 0.35vw, 1rem);
-  --font-size-base:  clamp(1rem,     0.95rem + 0.25vw, 1.125rem);
-  --font-size-lg:    clamp(1.25rem,  1.1rem  + 0.75vw, 1.5rem);
-  --font-size-xl:    clamp(1.5rem,   1.2rem  + 1.5vw,  2.25rem);
-  --font-size-2xl:   clamp(2rem,     1.5rem  + 2.5vw,  3.25rem);
-  --font-size-3xl:   clamp(2.5rem,   1.8rem  + 3.5vw,  4.5rem);
+  --tamano-fuente-xs:    clamp(0.75rem,  0.7rem  + 0.25vw, 0.875rem);
+  --tamano-fuente-sm:    clamp(0.875rem, 0.8rem  + 0.35vw, 1rem);
+  --tamano-fuente-base:  clamp(1rem,     0.95rem + 0.25vw, 1.125rem);
+  --tamano-fuente-grande:    clamp(1.25rem,  1.1rem  + 0.75vw, 1.5rem);
+  --tamano-fuente-xl:    clamp(1.5rem,   1.2rem  + 1.5vw,  2.25rem);
+  --tamano-fuente-2xl:   clamp(2rem,     1.5rem  + 2.5vw,  3.25rem);
+  --tamano-fuente-3xl:   clamp(2.5rem,   1.8rem  + 3.5vw,  4.5rem);
 
-  --font-weight-normal:   400;
-  --font-weight-medium:   500;
-  --font-weight-semibold: 600;
-  --font-weight-bold:     700;
+  --grosor-fuente-normal:    400;
+  --grosor-fuente-medio:     500;
+  --grosor-fuente-seminegrita: 600;
+  --grosor-fuente-negrita:   700;
 
-  --line-height-tight:  1.2;
-  --line-height-normal: 1.6;
-  --line-height-loose:  1.8;
+  --altura-linea-pequena:  1.2;
+  --altura-linea-mediana:  1.6;
+  --altura-linea-grande:   1.8;
 
-  --letter-spacing-tight: -0.02em;
-  --letter-spacing-normal: 0;
-  --letter-spacing-wide:   0.04em;
+  --espaciado-letras-cerrado: -0.02em;
+  --espaciado-letras-normal:  0;
+  --espaciado-letras-amplio:  0.04em;
 
   /* Espaciado  */
-  --spacing-2xs:  0.25rem;   /*  4px */
-  --spacing-xs:   0.5rem;    /*  8px */
-  --spacing-sm:   0.75rem;   /* 12px */
-  --spacing-md:   1rem;      /* 16px */
-  --spacing-lg:   1.5rem;    /* 24px */
-  --spacing-xl:   2rem;      /* 32px */
-  --spacing-2xl:  3rem;      /* 48px */
-  --spacing-3xl:  4rem;      /* 64px */
-  --spacing-4xl:  6rem;      /* 96px */
+  --espaciado-2xs:  0.25rem;   /*  4px */
+  --espaciado-xs:   0.5rem;    /*  8px */
+  --espaciado-sm:   0.75rem;   /* 12px */
+  --espaciado-md:   1rem;      /* 16px */
+  --espaciado-lg:   1.5rem;    /* 24px */
+  --espaciado-xl:   2rem;      /* 32px */
+  --espaciado-2xl:  3rem;      /* 48px */
+  --espaciado-3xl:  4rem;      /* 64px */
+  --espaciado-4xl:  6rem;      /* 96px */
 
   /* Bordes y radios */
-  --border-radius-sm:  0.375rem;
-  --border-radius-md:  0.625rem;
-  --border-radius-lg:  1rem;
-  --border-radius-full: 9999px;
+  --radio-borde-pequeno:  0.375rem;
+  --radio-borde-mediano:  0.625rem;
+  --radio-borde-grande:   1rem;
+  --radio-borde-completo: 9999px;
 
   /* Sombras */
-  --shadow-sm:  0 1px 3px  rgba(0, 0, 0, 0.2);
-  --shadow-md:  0 4px 12px rgba(0, 0, 0, 0.3);
-  --shadow-lg:  0 8px 30px rgba(0, 0, 0, 0.4);
+  --sombra-suave:  0 1px 3px  rgba(0, 0, 0, 0.2);
+  --sombra-media:  0 4px 12px rgba(0, 0, 0, 0.3);
+  --sombra-fuerte: 0 8px 30px rgba(0, 0, 0, 0.4);
 
   /* Transiciones */
-  --transition-ease:   cubic-bezier(0.22, 1, 0.36, 1);
-  --transition-duration:   0.3s;
+  --transicion-suavizado: cubic-bezier(0.22, 1, 0.36, 1);
+  --transicion-duracion:  0.3s;
 
   /*  Layout */
-  --content-width: 72rem;    /* 1152px */
-  --narrow-width:  48rem;    /*  768px */
+  --ancho-contenido: 72rem;    /* 1152px */
+  --ancho-estrecho:  48rem;    /*  768px */
 }

@@ -3,45 +3,45 @@
    ═══════════════════════════════════════════ */
 
 .card {
-  background-color: #1F2D28;
+  background-color: var(--color-fondo-alterno);
   border: 1px solid rgba(193, 208, 190, 0.12);
-  border-radius: var(--border-radius-lg);
-  padding: var(--spacing-xl);
+  border-radius: var(--radio-borde-grande);
+  padding: var(--espaciado-xl);
   transition:
-    transform var(--transition-duration) var(--transition-ease),
-    box-shadow var(--transition-duration) var(--transition-ease),
-    border-color var(--transition-duration) var(--transition-ease);
+    transform var(--transicion-duracion) var(--transicion-suavizado),
+    box-shadow var(--transicion-duracion) var(--transicion-suavizado),
+    border-color var(--transicion-duracion) var(--transicion-suavizado);
 }
 
 .card:hover {
   transform: translateY(-4px);
-  box-shadow: var(--shadow-lg);
-  border-color: var(--color-teal);
+  box-shadow: var(--sombra-fuerte);
+  border-color: var(--color-verde-azulado);
 }
 
-.card__tag {
+.card__etiqueta {
   display: inline-block;
-  font-size: var(--font-size-xs);
-  font-weight: var(--font-weight-medium);
-  letter-spacing: var(--letter-spacing-wide);
+  font-size: var(--tamano-fuente-xs);
+  font-weight: var(--grosor-fuente-medio);
+  letter-spacing: var(--espaciado-letras-amplio);
   text-transform: uppercase;
-  color: var(--color-accent);
-  margin-bottom: var(--spacing-sm);
+  color: var(--color-acento);
+  margin-bottom: var(--espaciado-sm);
 }
 
-.card__title {
-  font-size: var(--font-size-lg);
-  margin-bottom: var(--spacing-xs);
+.card__titulo {
+  font-size: var(--tamano-fuente-grande);
+  margin-bottom: var(--espaciado-xs);
 }
 
-.card__text {
-  font-size: var(--font-size-sm);
-  color: var(--color-text-muted);
-  line-height: var(--line-height-loose);
+.card__texto {
+  font-size: var(--tamano-fuente-sm);
+  color: var(--color-texto-suave);
+  line-height: var(--altura-linea-grande);
 }
 
-.card__footer {
-  margin-top: var(--spacing-lg);
-  padding-top: var(--spacing-md);
+.card__pie {
+  margin-top: var(--espaciado-lg);
+  padding-top: var(--espaciado-md);
   border-top: 1px solid rgba(193, 208, 190, 0.12);
 }

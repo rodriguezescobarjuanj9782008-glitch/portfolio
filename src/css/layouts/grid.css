@@ -2,7 +2,7 @@
 
 .grid {
   display: grid;
-  gap: var(--spacing-xl);
+  gap: var(--espaciado-xl);
 }
 
 .grid--2 {

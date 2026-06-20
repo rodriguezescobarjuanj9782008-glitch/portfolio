@@ -60,36 +60,36 @@
 
 
 body {
-  font-family: var(--font-mono);
-  font-size: var(--font-size-base);
-  font-weight: var(--font-weight-normal);
-  line-height: var(--line-height-normal);
-  color: var(--color-text);
-  background-color: var(--color-bg);
+  font-family: var(--fuente-mono);
+  font-size: var(--tamano-fuente-base);
+  font-weight: var(--grosor-fuente-normal);
+  line-height: var(--altura-linea-mediana);
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
 }
 
 h1, h2, h3, h4 {
-  font-family: var(--font-display);
-  font-weight: var(--font-weight-bold);
-  line-height: var(--line-height-tight);
-  letter-spacing: var(--letter-spacing-tight);
-  color: var(--color-off-white);
+  font-family: var(--fuente-titulos);
+  font-weight: var(--grosor-fuente-negrita);
+  line-height: var(--altura-linea-pequena);
+  letter-spacing: var(--espaciado-letras-cerrado);
+  color: var(--color-casi-blanco);
 }
 
-h1 { font-size: var(--font-size-3xl); }
-h2 { font-size: var(--font-size-2xl); }
-h3 { font-size: var(--font-size-xl);  }
-h4 { font-size: var(--font-size-lg);  }
+h1 { font-size: var(--tamano-fuente-3xl); }
+h2 { font-size: var(--tamano-fuente-2xl); }
+h3 { font-size: var(--tamano-fuente-xl);  }
+h4 { font-size: var(--tamano-fuente-grande);  }
 
 p + p {
-  margin-top: var(--spacing-md);
+  margin-top: var(--espaciado-md);
 }
 
 strong {
-  font-weight: var(--font-weight-semibold);
+  font-weight: var(--grosor-fuente-seminegrita);
 }
 
 small {
-  font-size: var(--font-size-sm);
-  color: var(--color-text-muted);
+  font-size: var(--tamano-fuente-sm);
+  color: var(--color-texto-suave);
 }

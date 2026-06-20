@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
 function initNav() {
   const nav = document.querySelector('.nav');
   const toggle = document.querySelector('.nav__toggle');
-  const links = document.querySelector('.nav__links');
+  const links = document.querySelector('.nav__enlaces');
 
   if (!nav) return;
 
@@ -20,6 +20,7 @@ function initNav() {
   };
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
+}
 
 
 /* ── Scroll Reveal ───────────────────────── */
