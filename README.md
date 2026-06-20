@@ -1,55 +1,99 @@
+<div align="center">
+
 # 💼 Portfolio — Juan Jesús Rodríguez Escobar
 
-Este es el proyecto del portfolio personal de **Juan Jesús Rodríguez Escobar**, Desarrollador Full Stack. El sitio web destaca por un diseño moderno, minimalista, de alto rendimiento y con una arquitectura modular CSS limpia.
+**Desarrollador Full Stack en formación · Diseño moderno, minimalista y modular**
+
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/es/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/es/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/es/docs/Web/JavaScript)
+[![Sin dependencias](https://img.shields.io/badge/Dependencias-Ninguna-2ea44f?style=for-the-badge)](#)
+[![Licencia](https://img.shields.io/badge/Licencia-MIT-blue?style=for-the-badge)](#licencia)
+
+</div>
 
 ---
 
-## 🚀 Características Principales
+## ✨ Sobre el proyecto
 
-- **Diseño Responsive & Fluid**: Adaptado para todo tipo de pantallas (móviles, tablets y ordenadores).
-- **CSS Modular**: Estructura organizada por módulos (base, layouts y componentes) sin depender de frameworks pesados como TailwindCSS o Bootstrap, manteniendo el rendimiento al máximo.
-- **Interactividad Fluida**: Animaciones de scroll reveal nativas con `IntersectionObserver`, respetando las preferencias de reducción de movimiento del usuario (`prefers-reduced-motion`).
-- **Navegación Dinámica**: Menú de navegación responsive con efecto traslúcido y cambio de estilo dinámico al hacer scroll.
-- **Rendimiento y SEO**: Optimizado con fuentes de Google Fonts cargadas de forma eficiente, semántica HTML5 adecuada y meta descripciones completas.
+Portfolio personal de **Juan Jesús Rodríguez Escobar**, aspirante a Técnico en Desarrollo de Aplicaciones Web y Software. El sitio está construido con **HTML5, CSS3 y JavaScript vanilla**, sin frameworks pesados, priorizando rendimiento, accesibilidad y una arquitectura CSS modular limpia.
 
----
-
-## 🛠️ Tecnologías Utilizadas
-
-- **Core**: HTML5 y JavaScript (ES6+).
-- **Estilos**: CSS3 con Variables CSS avanzadas e imports modulares.
-- **Interactividad**: Vanilla JS nativo (sin dependencias de librerías externas).
+🔗 **Web en vivo:** [`juanjesus.netlify.app`](#)
+🐙 **Repositorio:** [github.com/juanjesusrodriguez-08/portfolio](https://github.com/juanjesusrodriguez-08/portfolio)
 
 ---
 
-## 📁 Estructura del Proyecto
+## 🚀 Características
 
-El proyecto sigue una estructura limpia y fácil de mantener:
+- 📱 **Diseño responsive** adaptado a móvil, tablet y escritorio.
+- 🧩 **CSS modular** organizado en `base`, `layouts` y `components`.
+- 🎞️ **Animaciones fluidas** con `IntersectionObserver` y soporte de `prefers-reduced-motion`.
+- 🧭 **Navegación dinámica** con menú traslúcido y cambio de estilo al hacer scroll.
+- ⚡ **Cero dependencias** externas: nada de Tailwind, Bootstrap ni jQuery.
+- 🔍 **SEO y semántica** optimizados con HTML5, meta tags y fuentes eficientes.
+
+---
+
+## 📁 Estructura
 
 ```text
 portfolio/
 ├── js/
-│   └── main.js           # Lógica de navegación e interactividad (Scroll Reveal)
-├── src/
-│   └── css/
-│       ├── base/         # Reset, tokens globales y tipografía
-│       ├── components/   # Estilos de botones, tarjetas, menú nav y pie de página
-│       ├── layouts/      # Grid, secciones y estructura del Hero
-│       └── main.css      # Archivo index que importa todos los archivos CSS
-├── index.html            # Estructura principal del sitio web
-└── README.md             # Documentación del proyecto (este archivo)
+│   └── main.js              # Navegación, scroll reveal e interactividad
+├── public/
+│   ├── favicon.png
+│   └── assets/images/       # Iconos sociales (GitHub, LinkedIn)
+├── src/css/
+│   ├── base/                # Reset, tokens y tipografía
+│   ├── components/          # Botones, tarjetas, nav y footer
+│   ├── layouts/             # Grid, secciones y hero
+│   └── main.css             # Entry point que importa el resto
+├── index.html               # Estructura principal del sitio
+├── log.md                   # Historial de cambios y refactorizaciones
+├── add.md                   # Historial de archivos añadidos
+└── README.md                # Este archivo
 ```
 
 ---
 
-## 💻 Desarrollo Local
+## 💻 Desarrollo local
 
-Para visualizar y trabajar en el proyecto localmente, simplemente abre el archivo `index.html` en cualquier navegador web o utiliza una extensión de servidor local como *Live Server* en tu editor de código preferido.
+No requiere build ni instalaciones. Solo necesitas abrir el proyecto en tu navegador.
+
+**Opción 1 — Directo:**
+```bash
+# Abre index.html con tu navegador favorito
+xdg-open index.html      # Linux
+open index.html          # macOS
+start index.html         # Windows
+```
+
+**Opción 2 — Servidor local (recomendado):**
+```bash
+# Con Python 3
+python3 -m http.server 8000
+
+# O usa la extensión "Live Server" en VS Code
+```
+
+Luego visita `http://localhost:8000` en tu navegador.
 
 ---
 
-## 📝 Registro de Cambios (Hyperlog)
+## 📬 Contacto
 
-El proyecto cuenta con un sistema de registro de cambios automático (`.md` logs) ubicado en la raíz del proyecto para realizar un seguimiento continuo del desarrollo:
-- [log.md](file:///home/juanjesus/work/repos/portfolio/log.md): Historial de cambios y refactorizaciones de código.
-- [add.md](file:///home/juanjesus/work/repos/portfolio/add.md): Historial de nuevos archivos añadidos.
+- ✉️ **Email:** [juanjerodriesco@gmail.com](mailto:juanjerodriesco@gmail.com)
+- 🐙 **GitHub:** [@juanjesusrodriguez-08](https://github.com/juanjesusrodriguez-08)
+- 💼 **LinkedIn:** *(añadir enlace)*
+
+---
+
+## 📄 Licencia
+
+Este proyecto se distribuye bajo la licencia **MIT**. Si te resulta útil, una estrella ⭐ en el repo se agradece.
+
+<div align="center">
+
+Hecho con cuidado por **Juan Jesús Rodríguez Escobar** · © 2026
+
+</div>
